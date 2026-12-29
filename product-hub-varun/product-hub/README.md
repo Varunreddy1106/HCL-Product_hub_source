@@ -1,7 +1,5 @@
 # Product Hub — Spring Boot + FakeStore API
 
-**Authors:** Varun and Soumith (group project). This is Varun’s copy.
-
 
 An independently structured Spring Boot REST backend for local product management, with a separate read-only integration to [FakeStore API](https://fakestoreapi.com/). Local CRUD data is persisted in an H2 database using Spring Data JPA; external FakeStore data is fetched live and is not mixed with local records.
 
